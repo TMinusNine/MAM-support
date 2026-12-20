@@ -1,10 +1,10 @@
 ---
-title: MAM Support
+title: Mechanism Analyser Support
 ---
 
-# MAM
+# Mechanism Analyser
 
-MAM analyses planar mechanisms (linkages, slider-cranks, gear trains and cams) on iPhone, iPad and Mac.
+Mechanism Analyser (formerly MAM) studies planar mechanisms (linkages, slider-cranks, gear trains and cams) on iPhone, iPad and Mac.
 
 ## Support
 

@@ -1,14 +1,14 @@
 ---
-title: MAM Privacy Policy
+title: Mechanism Analyser Privacy Policy
 ---
 
 # Privacy Policy
 
-*Last updated: 1 December 2026*
+*Last updated: 20 December 2026*
 
-MAM is an app for analysing planar mechanisms on iPhone, iPad and Mac.
+Mechanism Analyser (formerly MAM) is an app for analysing planar mechanisms on iPhone, iPad and Mac.
 
-**MAM does not collect, store or share any personal data.**
+**Mechanism Analyser does not collect, store or share any personal data.**
 
 - The app has no accounts, advertising, analytics or tracking, and includes no third-party code that does.
 - The app does not connect to the internet.
@@ -23,11 +23,11 @@ Questions: see the [support page](./).
 
 # Informativa sulla privacy
 
-*Ultimo aggiornamento: 1 dicembre 2026*
+*Ultimo aggiornamento: 20 dicembre 2026*
 
-MAM è un'app per l'analisi di meccanismi piani su iPhone, iPad e Mac.
+Mechanism Analyser (prima MAM) è un'app per l'analisi di meccanismi piani su iPhone, iPad e Mac.
 
-**MAM non raccoglie, conserva né condivide alcun dato personale.**
+**Mechanism Analyser non raccoglie, conserva né condivide alcun dato personale.**
 
 - L'app non ha account, pubblicità, statistiche d'uso o tracciamento, e non contiene codice di terze parti che li abbia.
 - L'app non si collega a internet.
